@@ -21,8 +21,6 @@ Sensitive data like aws creds, are stored in a .env file
 
 ## Directory structure
 
-* Tip: try the tree bash command
-
 ```shell
 
 ```
