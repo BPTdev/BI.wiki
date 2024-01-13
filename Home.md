@@ -17,7 +17,17 @@ List all dependencies and their version needed by the project as :
 
 ### Configuration
 
-Sensitive data like aws creds, are stored in a .env file
+Sensitive data like aws credentials, are stored in a .env file
+
+## Deployment
+
+### On dev environment
+
+To get the dependencies you must install them with pip3
+To run the tests, open a terminal at root of repo and write `python3 DataObjectTest.py` or `python3 LabelDetectorTest.py`
+
+### On integration environment
+
 
 ## Directory structure
 
