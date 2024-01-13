@@ -22,19 +22,18 @@ Sensitive data like aws creds, are stored in a .env file
 ## Directory structure
 
 ```shell
+├── 1.png
+├── 2.png
 ├── DataObject
-│   ├── 4.png
 │   ├── AwsDataObjectImpl.py
-│   ├── DataObjectTest.py
 │   ├── IDataObject.py
-│   ├── __pycache__
-│   │   ├── AwsDataObjectImpl.cpython-311.pyc
-│   │   └── IDataObject.cpython-311.pyc
-│   └── image.png
+│   └── __pycache__
+│       ├── AwsDataObjectImpl.cpython-311.pyc
+│       └── IDataObject.cpython-311.pyc
+├── DataObjectTest.py
 ├── LabelDetector
 │   ├── AwsLabelDetectorImpl.py
 │   ├── ILabelDetector.py
-│   ├── LabelDetectorTest.py
 │   ├── RekognitionClient.py
 │   ├── __pycache__
 │   │   ├── AwsLabelDetectorImpl.cpython-311.pyc
@@ -42,9 +41,10 @@ Sensitive data like aws creds, are stored in a .env file
 │   │   └── RekognitionClient.cpython-311.pyc
 │   ├── image.png
 │   └── keys.json
-├── keys.json
-├── keys.json.example
-└── main.py
+├── LabelDetectorTest.py
+├── main.py
+├── sql
+└── tmp
 ```
 
 ## Collaborate
