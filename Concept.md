@@ -4,7 +4,7 @@
 
 ### **Local Storage of Language Packs**
 
-- **Pre-load and Store Locally**: Language packs should be pre-loaded and stored using client-side storage solutions like `localStorage` or `IndexedDB`. This ensures that language resources are available offline.
+- **Pre-load and Store Locally**: Language packs should be pre-loaded and stored using client-side storage solution like `localStorage`. This ensures that language resources are available offline.
   
 - **Library Support**: Utilize libraries such as `i18next` for supporting offline language switching by storing translations in the browser.
 
