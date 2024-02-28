@@ -62,10 +62,6 @@ To run the sequence open a terminal at root of repo and write `python3 main.py`
 ## Collaborate
 
 
-## License
-
-* [glp-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
-
 ## Contact
 
 * Issue GitHub, Teams, Mail
