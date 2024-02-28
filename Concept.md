@@ -19,3 +19,5 @@
 - Update both the application state and local storage with the new language preference whenever the user changes the language.
 
 
+# Mocking 
+To test the website [Mockoon](https://mockoon.com/) will be used
